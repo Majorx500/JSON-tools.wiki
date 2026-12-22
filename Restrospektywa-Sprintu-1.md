@@ -10,3 +10,8 @@
 ## Co jako zespół powinniśmy kontynuować robić?
 * Aktualizować tablicę projektu 
 * Dobrze nazywać i opisywać PRy
+
+# Plany na następny sprint:
+* GUI
+* Testy jednostkowe
+* Dokumentacja nowych klas
